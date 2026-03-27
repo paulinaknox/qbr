@@ -1,0 +1,61 @@
+{
+  "company_name": "Acme Corp",
+  "quarter": "Q1",
+  "year": 2026,
+  "presenter": "Jane Smith, VP of Operations",
+  "date": "March 27, 2026",
+
+  "executive_summary": "Q1 2026 was a strong quarter for Acme Corp. Revenue exceeded targets by 8%, driven by expansion into the EMEA market and the successful launch of our Enterprise tier. Customer retention remained high at 94%, while new logo acquisition grew 22% quarter-over-quarter. We continued investing in R&D with the release of three major product features. Key challenges included rising infrastructure costs and longer-than-expected sales cycles in the SMB segment.",
+
+  "financials": {
+    "revenue": 4200000,
+    "revenue_target": 3900000,
+    "costs": 2800000,
+    "gross_margin": 33.3,
+    "net_income": 1400000,
+    "revenue_growth_pct": 15.2
+  },
+
+  "kpis": [
+    {"name": "Monthly Recurring Revenue (MRR)", "actual": 1400000, "target": 1300000, "unit": ""},
+    {"name": "Customer Retention Rate", "actual": 94.0, "target": 92.0, "unit": "%"},
+    {"name": "Net Promoter Score", "actual": 72, "target": 70, "unit": ""},
+    {"name": "New Logos", "actual": 48, "target": 40, "unit": ""},
+    {"name": "Avg Deal Size", "actual": 28500, "target": 25000, "unit": ""},
+    {"name": "Support Ticket Resolution Time", "actual": 4.2, "target": 6.0, "unit": " hrs"}
+  ],
+
+  "highlights": [
+    "Revenue exceeded target by 8% ($4.2M vs $3.9M)",
+    "Launched Enterprise tier with 12 initial customers",
+    "EMEA expansion delivered 30% of new pipeline",
+    "Reduced churn by 1.5 percentage points",
+    "Shipped v3.0 with AI-powered analytics"
+  ],
+
+  "challenges": [
+    "Infrastructure costs grew 18% due to scaling",
+    "SMB sales cycle lengthened from 28 to 42 days",
+    "Two senior engineers departed in February",
+    "APAC market entry delayed to Q2"
+  ],
+
+  "next_quarter_goals": [
+    {
+      "title": "Hit $4.8M revenue target",
+      "description": "Focus on Enterprise upsells and EMEA pipeline conversion to achieve 14% QoQ growth."
+    },
+    {
+      "title": "Launch APAC go-to-market",
+      "description": "Establish regional partnerships and hire initial sales team in Singapore."
+    },
+    {
+      "title": "Reduce infrastructure costs by 10%",
+      "description": "Migrate primary workloads to spot instances and optimize database queries."
+    },
+    {
+      "title": "Ship v3.1 with self-serve onboarding",
+      "description": "Reduce time-to-value for SMB customers and decrease support ticket volume."
+    }
+  ]
+}
